@@ -11,8 +11,9 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 /-!
 # Matroids of vectors give ideal secret sharing schemes
 
-A partial converse: if the matroid comes from vectors over a finite field, its port is the access
-structure of an ideal scheme. A row of the table is a linear form, applied to the vectors.
+A partial converse, which is Theorem 2 of the paper for fields: if the matroid comes from vectors
+over a finite field, its port is the access structure of an ideal scheme. A row of the table is a
+linear form, applied to the vectors.
 -/
 
 @[expose] public section

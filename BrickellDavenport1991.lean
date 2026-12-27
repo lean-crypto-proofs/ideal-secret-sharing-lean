@@ -3,5 +3,8 @@ module
 public import BrickellDavenport1991.Scheme
 public import BrickellDavenport1991.Dichotomy
 public import BrickellDavenport1991.Matroid
+public import BrickellDavenport1991.Connected
+public import BrickellDavenport1991.Count
 public import BrickellDavenport1991.Linear
+public import BrickellDavenport1991.Nearfield
 public import BrickellDavenport1991.Examples

@@ -14,6 +14,9 @@ open Lean
 #print axioms BrickellDavenport1991.determines_or_free
 #print axioms BrickellDavenport1991.IsIdeal.existsUnique_matroid
 #print axioms BrickellDavenport1991.IsIdeal.determines_congr
+#print axioms BrickellDavenport1991.IsIdeal.exists_connected_matroid
+#print axioms BrickellDavenport1991.IsIdeal.card_eq_of_not_determines
+#print axioms BrickellDavenport1991.nearTable_not_isPerfect
 #print axioms BrickellDavenport1991.IsIdeal.exists_port
 #print axioms BrickellDavenport1991.minimal_port_iff
 #print axioms BrickellDavenport1991.isIdeal_port
