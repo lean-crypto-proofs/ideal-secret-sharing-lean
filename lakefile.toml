@@ -2,6 +2,7 @@ name = "ideal_secret_sharing"
 version = "0.1.0"
 description = "Ideal secret sharing schemes come from matroids, after Brickell and Davenport (1991)"
 keywords = ["cryptography", "secret-sharing", "matroids"]
+homepage = "https://github.com/lean-crypto-proofs/ideal-secret-sharing-lean"
 license = "Apache-2.0"
 defaultTargets = ["BrickellDavenport1991"]
 
