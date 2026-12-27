@@ -1,0 +1,20 @@
+name = "ideal_secret_sharing"
+version = "0.1.0"
+description = "Ideal secret sharing schemes come from matroids, after Brickell and Davenport (1991)"
+keywords = ["cryptography", "secret-sharing", "matroids"]
+license = "Apache-2.0"
+defaultTargets = ["BrickellDavenport1991"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "BrickellDavenport1991"
